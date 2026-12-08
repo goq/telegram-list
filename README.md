@@ -363,6 +363,10 @@
 * [Remote Dev Jobs](https://t.me/remotedevjobs) — Удаленная работа для программистов
 * [Job for Sysadmin & DevOps](https://t.me/fordevops) — Вакансии для Сисадминов, DevOps & SRE.
 * [Вакансии для начинающих](https://t.me/junior_vacancies) — Вакансии для начинающих разработчиков, тестировщиков, аналитиков и т.д.
+* [Young & Junior](https://t.me/young_june) — Вакансии для джунов и стажировки в IT, все вакансии с фильтрами на [youngjunior.ru](https://youngjunior.ru/)
+* [Young Стажёр](https://t.me/young_intern) — Стажировки в IT-компаниях для студентов и начинающих
+* [Ква инженер — QA junior](https://t.me/jun_qa) — Вакансии и стажировки для начинающих тестировщиков
+* [Джун Дизайнер](https://t.me/junior_designers) — Вакансии и стажировки для начинающих дизайнеров
 
 [(Назад к меню)](#Меню)
 

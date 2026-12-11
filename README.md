@@ -707,6 +707,7 @@
 * [PHPize.online](https://t.me/phpize_online) — Чат поддержки проекта https://PHPize.online Вопросы по функционалу сайта, а также любые вопросы по PHP & SQL
 * [Illuminati Inc.](https://t.me/illuminatinc) - IT-сообщество, в котором обмениваются опытом и делятся полезной информацией
 * [HTML • CSS • JS](https://t.me/russian_frontend) - Сообщество фронтенд разработчиков
+* [DevHarbor](https://t.me/devharborhq) — Международное англоязычное сообщество разработчиков: вопросы и ответы, свои проекты, open source, Linux, безопасность, дроны.
 
 [(Назад к меню)](#Меню)
 

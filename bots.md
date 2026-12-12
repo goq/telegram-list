@@ -56,6 +56,7 @@
 * [@recordForEventBot](https://t.me/recordForEventBot) - Бот для ведения списка людей, записавшихся на событие.
 * [@setwmbot](https://t.me/setwmbot) - Бот для автоматического добавления водяных знаков на всех фото, видео или Gif.
 * [@StickerStickyBot](https://t.me/StickerStickyBot) - Бот, общающийся с помощью стикеров - разбавляет беседы забавными контекстозависимыми картинками и анимациями.
+* [@sieveguard_bot](https://t.me/sieveguard_bot) [Source](https://github.com/incidere/sieveguard) — Open-source антиспам-бот на Zig: графическая PNG-капча (включая проверку заявок в ЛС), бан-лист CAS, блокировка спама от имени каналов и песочница для новичков с белым списком GitHub.
 [(Назад к меню)](#Разделы)
 
 ##### Книги и фильмы
@@ -131,6 +132,7 @@
 * [@MemePlexBot](https://t.me/MemePlexBot) - Поиск мемов по тексту с картинки
 * [@noword_eng_bot](https://t.me/noword_eng_bot) - Мини-приложение для изучения английских слов. Тысячи слов, разделённых по уровням сложности, проверка перевода и множество других функций.
 * [@flash_ai_bot](https://t.me/flash_ai_bot) - ChatGPT-like бот, только быстрый и бесплатный. Поддерживает голосовые сообщения. Работает на базе модели Llama-3 70B.
+* [@cleanindex_bot](https://t.me/cleanindex_bot) [Source](https://github.com/incidere/clean-telegram-index) — Чистый поиск и инлайн-каталог публичных Telegram-групп и каналов (RU/EN/ZH) без платных клонов и рекламного мусора.
 
 [(Назад к меню)](#Разделы)
 

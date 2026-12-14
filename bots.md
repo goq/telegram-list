@@ -80,6 +80,7 @@
 [(Назад к меню)](#Разделы)
 
 ##### Прочие боты
+* [@kyc_ton_bot](https://t.me/kyc_ton_bot) — BLC KYC Verifier: проверка паспорта и селфи для гражданства в DAO BulCoin (Mini App https://kyc.blc.cab).
 * [@Lingvanexbot](https://t.me/lingvanexbot) - Переводчик на основе нейросетей для более чем 50 языков.
 * [Yandex Image Search](https://t.me/pic) — Бот поиска картинок от Яндекса. Inline
 * [Yandex.Translate](https://t.me/YTranslateBot) - Бот-переводчик от Яндекса

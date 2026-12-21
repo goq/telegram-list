@@ -151,6 +151,7 @@
 * [Записки программиста](https://t.me/eaxme) — Анонсы постов из блога "Записки программиста" (EAX.ME)
 * [Dodo Pizza Mobile](https://t.me/dodoMobile) — Канал про iOS-разработку в Додо Пицце: swift, UI, книги.
 * [IT Meeting](https://t.me/ITMeeting) — Канал информирования о предстоящих митапах и конференций в области программирования.
+* [Coffee&Code](https://t.me/coffeecode) — Анонсы встреч IT-специалистов за кофе в разных городах и онлайн.
 * [Google Apps Script Russian](https://t.me/gasru) — Все, что связано с Google Apps Script.
 * [Connection with Coding](https://t.me/cccoding) — Канал про программирование и робототехнику.
 * [Game Dev Porn](https://t.me/gamedevporn) — Организованное интересное про геймдев. Киберклан. Делитесь с фаертимой.
@@ -959,7 +960,6 @@
 [(Назад к меню)](#Меню)
 
 ##### Мобильная разработка
-* [Coffee&Code | Community | Mobile | Android | iOS](https://t.me/coffeeCodeEverywhere) — Канал с регулярными офлайн встречами мобильных разработчиков
 * [Android Developers](https://t.me/android_ru) — Чат про разработку под Android
 * [Android. Разработка](https://t.me/androidev) — Чат про разработку под Android
 * [iOS Developers](https://t.me/ios_ru) — Чат про разработку под iOS
@@ -974,7 +974,6 @@
 * [Android_Declarative](https://t.me/android_declarative) — Чат русскоязычного android-сообщества, посвященный декларативным UI-фреймворкам: Jetpack Compose, Anko, Anvil, Litho
 * [SwiftBook](https://t.me/swiftbook_chat) — Чат про Swift от проекта [swiftbook.ru](https://swiftbook.ru)
 * [Android Guards Chat](https://t.me/android_guards) — Чат для вопросов по безопасности Android
-* [Coffee&Code | Chat | Mobile | Flutter | Android | Kotlin | iOS | Swift](https://t.me/ChatCoffeeCode) — Чат комьюнити мобильных разработчиков Coffee&Code
 
 [(Назад к меню)](#Меню)
 
@@ -1105,6 +1104,7 @@
 * [API WILDBERRIES for Dev](https://t.me/wildberriesApiForDev) — Неофициальная группа по обсуждению API Wildberries
 * [Ozon for Dev - чат разработчиков](https://t.me/OZON_int) — Официальная группа обсуждения интеграции и помощи в подключении к интерфейсам OZON.
 * [Беспилотники. Особое мнение](https://t.me/UAVPro) — Площадка для взаимодействия профессионального сообщества разработчиков, производителей и эксплуатантов БАС.
+* [Общий чат Coffee&Code](https://t.me/ChatCoffeeCode) — Разработчики, дизайнеры и другие IT-специалисты знакомятся и обсуждают работу.
 
 [(Назад к меню)](#Меню)
 
